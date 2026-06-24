@@ -9,6 +9,11 @@
 # production
 /build
 
+# local scraper feed previews
+/public/upcoming-local*.json
+/public/upcoming-local*.jl
+/public/upcoming-local*.jsonl
+
 # misc
 .DS_Store
 .env.local

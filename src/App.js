@@ -175,7 +175,7 @@ const App = () => {
         <div className="container">
           <header className="App-header">
             <img src={logo} alt="City Bureau logo" />
-            <h1 className="title">City Scrapers Events</h1>
+            <h1 className="title">{config.APP_TITLE}</h1>
             <a href={config.EVENT_SOURCE} className="is-pulled-right">
               Download Source Data
             </a>
